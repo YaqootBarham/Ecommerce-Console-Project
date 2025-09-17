@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ecommerce console Project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4b4f3cd72796297f36d39b9c4fe524cb467d030")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ecommerce console Project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ecommerce console Project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
